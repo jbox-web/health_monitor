@@ -19,7 +19,7 @@ Always go through the project binstubs (`bin/rspec`, `bin/rubocop`, `bin/rake`, 
 
 ### Multi-version testing (Appraisal)
 
-The gem is tested against several Rails versions defined in `Appraisals` (Rails 7.2, 8.0, 8.1), generated into `gemfiles/*.gemfile`. CI (`.github/workflows/ci.yml`) runs the matrix across Ruby 3.2–4.0.
+The gem is tested against several Rails versions defined in `Appraisals` (Rails 8.1), generated into `gemfiles/*.gemfile`. CI (`.github/workflows/ci.yml`) runs the matrix across Ruby 3.2–4.0.
 
 - Regenerate gemfiles after editing `Appraisals`: `bin/appraisal install`
 - Run specs under one Rails version: `bin/appraisal rails_8.1 rspec`
