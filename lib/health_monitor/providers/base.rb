@@ -29,9 +29,10 @@ module HealthMonitor
       class << self
         # Name used in the result payload and matched (case-insensitively,
         # downcased) by the ?providers[]= filter. Defaults to the demodulized
-        # class name; override to expose a custom label.
+        # class name; override to expose a custom label. Not memoized: a
+        # non-main Ractor cannot write a class-level instance variable.
         def provider_name
-          @provider_name ||= name.demodulize
+          name.demodulize
         end
 
         def configure

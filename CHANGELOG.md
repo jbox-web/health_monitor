@@ -10,6 +10,8 @@
 
 - Add support for Rails 7.2, 8.0 and 8.1, and for Ruby 3.2 through 4.0
 
+- Stop memoizing `provider_name` and freeze the version string, so that a non-main Ractor can read both
+
 ## 8.6.0 (2020-04-05)
 
 - Add support of Ruby 2.7
