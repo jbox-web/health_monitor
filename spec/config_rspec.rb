@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 RSpec.configure do |config|
+  config.include ActiveSupport::Testing::TimeHelpers
   config.include Capybara::DSL
   config.include HealthMonitor::Engine.routes.url_helpers
 

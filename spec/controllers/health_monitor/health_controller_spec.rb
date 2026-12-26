@@ -7,9 +7,9 @@ RSpec.describe HealthMonitor::HealthController, type: :controller do # rubocop:d
 
   let(:time) { Time.local(1990) }
 
-  before { Timecop.freeze(time) }
+  before { travel_to(time) }
 
-  after { Timecop.return }
+  after { travel_back }
 
   describe 'basic authentication' do
     let(:username) { 'username' }

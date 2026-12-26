@@ -14,7 +14,6 @@ gem "rspec-rails"
 gem "sidekiq"
 gem "simplecov"
 gem "sqlite3", "~> 2.1.0"
-gem "timecop"
 gem "guard-rspec", require: false
 gem "rubocop", require: false
 gem "rubocop-capybara", require: false

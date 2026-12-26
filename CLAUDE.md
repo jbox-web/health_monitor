@@ -44,7 +44,7 @@ Zeitwerk-loaded (`lib/health_monitor.rb`), the engine self-configures on boot vi
 
 - `spec/dummy/` is a minimal host Rails app the engine mounts into; controller and feature specs exercise the real `/check` endpoint through it.
 - `spec/support/providers.rb` and `spec/support/models.rb` hold shared provider/model fixtures.
-- Backend fakes: `rediska` (Redis), `timecop`, `database_cleaner`, `capybara` for feature specs.
+- Backend fakes: `rediska` (Redis), `ActiveSupport::Testing::TimeHelpers` (`travel_to`), `database_cleaner`, `capybara` for feature specs.
 
 ## Conventions
 

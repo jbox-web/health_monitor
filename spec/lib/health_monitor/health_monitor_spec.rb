@@ -6,11 +6,11 @@ RSpec.describe HealthMonitor do
   before do
     described_class.configuration = HealthMonitor::Configuration.new
 
-    Timecop.freeze(time)
+    travel_to(time)
   end
 
   after do
-    Timecop.return
+    travel_back
     described_class.configuration = HealthMonitor::Configuration.new
   end
 

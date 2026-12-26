@@ -18,7 +18,6 @@ gem 'rspec-rails'
 gem 'sidekiq'
 gem 'simplecov'
 gem 'sqlite3', '~> 2.1.0'
-gem 'timecop'
 
 # Dev tools / linter
 gem 'guard-rspec',         require: false
